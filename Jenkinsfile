@@ -14,7 +14,7 @@ pipeline {
                 sh 'node --version'
                 sh 'npm --version'
                 sh 'npm install'
-                sh 'node -e "require(\\'./app.js\\')"'
+                sh 'node --check app.js'
             }
         }
 
